@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-taxly-50: #f0fdf4;
+  --color-taxly-100: #dcfce7;
+  --color-taxly-200: #bbf7d0;
+  --color-taxly-300: #86efac;
+  --color-taxly-400: #4ade80;
+  --color-taxly-500: #22c55e;
+  --color-taxly-600: #16a34a;
+  --color-taxly-700: #15803d;
+  --color-taxly-800: #166534;
+  --color-taxly-900: #14532d;
+  --color-taxly-950: #052e16;
+  --color-dark-900: #0f172a;
+  --color-dark-800: #1e293b;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased text-slate-900 bg-white;
+  }
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  @apply bg-white/70 backdrop-blur-lg border border-white/20;
+}
+
+.glass-dark {
+  @apply bg-slate-900/80 backdrop-blur-lg border border-slate-700/50;
+}
