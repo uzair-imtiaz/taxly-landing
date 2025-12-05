@@ -1,44 +1,76 @@
 import React from 'react';
-import { XCircle } from 'lucide-react';
+import { AlertCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
+import complexityIcon from '../assets/complexity.png';
+import signIcon from '../assets/sign.png';
+import resourceAllocationIcon from '../assets/resource-allocation.png';
+import financialIcon from '../assets/financial.png';
 
 const Problem = () => {
   const painPoints = [
-    "Tax is complicated for everyday Australians",
-    "Xero & MYOB are too complex for individuals",
-    "People lose receipts & deductions",
-    "BAS, GST, and income tracking is a mess",
-    "Doing taxes once a year leads to mistakes",
-    "Accountants are expensive"
+    {
+      icon: complexityIcon,
+      title: "Spreadsheets & Confusion",
+      description: "Complex tax software like Xero and MYOB were built for accountants, not everyday Australians trying to do their own taxes.",
+      isImage: true
+    },
+    {
+      icon: signIcon,
+      title: "Lost Receipts & Deductions",
+      description: "Scattered receipts, lost invoices, and forgotten deductions mean you're leaving money on the table every tax season.",
+      isImage: true
+    },
+    {
+      icon: resourceAllocationIcon,
+      title: "Tax Compliance Headaches",
+      description: "Tracking BAS, GST, and income throughout the year is overwhelming, and mistakes cost you time and money.",
+      isImage: true
+    },
+    {
+      icon: financialIcon,
+      title: "Expensive Accountants",
+      description: "Professional help costs thousands annually. Why pay that when a simpler solution could handle it all?",
+      isImage: true
+    }
   ];
 
   return (
     <section className="py-24 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto ">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold text-slate-900 mb-6">
             Tax doesn’t have to be confusing.<br />
             <span className="text-taxly-600">Taxly makes it simple.</span>
           </h2>
           <p className="text-lg text-slate-600">
-            Stop struggling with spreadsheets, shoeboxes of receipts, and complex software designed for accountants.
+            Stop struggling with spreadsheets, shoeboxes of receipts, and complex software designed for accountants. We've identified the real problems Australian businesses face.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {painPoints.map((point, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              className="p-6 rounded-2xl bg-red-50/50 border border-red-100 hover:border-red-200 transition-colors flex items-start gap-4"
-            >
-              <XCircle className="w-6 h-6 text-red-500 shrink-0 mt-0.5" />
-              <p className="font-medium text-slate-700">{point}</p>
-            </motion.div>
-          ))}
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+          {painPoints.map((point, index) => {
+            const IconComponent = point.icon;
+            return (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 0 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="flex flex-col items-start text-start"
+              >
+                <div className="mb-4 rounded-lg">
+                  {point.isImage ? (
+                    <img src={point.icon} alt={point.title} className="w-8 h-8" />
+                  ) : (
+                    <point.icon className="w-6 h-6" />
+                  )}
+                </div>
+                <h3 className="text-lg font-bold text-slate-900 mb-3 text-start">{point.title}</h3>
+                <p className="text-sm text-slate-600 leading-relaxed text-start">{point.description}</p>
+              </motion.div>
+            );
+          })}
         </div>
       </div>
     </section>

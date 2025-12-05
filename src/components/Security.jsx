@@ -21,7 +21,7 @@ const Security = () => {
             <p className="text-lg text-slate-600 mb-8">
               We use enterprise-grade security to ensure your financial information is protected at all times. We never share your data with third parties.
             </p>
-            
+
             <div className="grid sm:grid-cols-2 gap-8">
               {features.map((feature, index) => (
                 <div key={index} className="flex gap-4">
@@ -36,19 +36,19 @@ const Security = () => {
               ))}
             </div>
           </div>
-          
+
           <div className="lg:w-1/2 relative">
             <div className="absolute inset-0 bg-gradient-to-tr from-taxly-500/20 to-blue-500/20 rounded-3xl blur-3xl"></div>
             <div className="relative bg-white border border-slate-100 rounded-3xl p-8 shadow-xl">
               <div className="flex items-center justify-center py-12">
                 <Shield size={120} className="text-taxly-500 opacity-20" />
                 <div className="absolute inset-0 flex items-center justify-center">
-                   <Lock size={48} className="text-taxly-600" />
+                  <Lock size={48} className="text-taxly-600" />
                 </div>
               </div>
               <div className="text-center">
-                 <div className="text-2xl font-bold text-slate-900 mb-2">100% Secure</div>
-                 <p className="text-slate-500">Verified by leading security auditors</p>
+                <div className="text-2xl font-bold text-slate-900 mb-2">100% Secure</div>
+                <p className="text-slate-500">Verified by leading security auditors</p>
               </div>
             </div>
           </div>

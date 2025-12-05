@@ -37,7 +37,7 @@ const Navbar = () => {
           <button className="text-slate-900 font-medium hover:text-taxly-600 transition-colors">
             Login
           </button>
-          <button className="bg-taxly-500 hover:bg-taxly-600 text-white px-5 py-2.5 rounded-full font-medium transition-all shadow-lg shadow-taxly-500/20 hover:shadow-taxly-500/40">
+          <button className="bg-taxly-500 hover:bg-taxly-600 text-white px-4 py-2 rounded-full font-medium transition-all shadow-lg shadow-taxly-500/20 hover:shadow-taxly-500/40">
             Get Started
           </button>
         </div>
@@ -59,7 +59,7 @@ const Navbar = () => {
           <a href="#faq" className="text-slate-600 font-medium" onClick={() => setIsMobileMenuOpen(false)}>FAQ</a>
           <hr className="border-slate-100" />
           <button className="text-slate-900 font-medium text-left">Login</button>
-          <button className="bg-taxly-500 text-white px-5 py-2.5 rounded-full font-medium text-center">Get Started</button>
+          <button className="bg-taxly-500 text-white px-4 py-2 rounded-full font-medium text-center">Get Started</button>
         </div>
       )}
     </nav>

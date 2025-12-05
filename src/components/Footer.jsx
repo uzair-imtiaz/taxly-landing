@@ -23,7 +23,7 @@ const Footer = () => {
               <a href="#" className="hover:text-white transition-colors"><Instagram size={20} /></a>
             </div>
           </div>
-          
+
           <div>
             <h4 className="text-white font-bold mb-4">Product</h4>
             <ul className="space-y-2 text-sm">
@@ -33,7 +33,7 @@ const Footer = () => {
               <li><a href="#" className="hover:text-taxly-400 transition-colors">Roadmap</a></li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="text-white font-bold mb-4">Company</h4>
             <ul className="space-y-2 text-sm">
@@ -43,7 +43,7 @@ const Footer = () => {
               <li><a href="#" className="hover:text-taxly-400 transition-colors">Contact</a></li>
             </ul>
           </div>
-          
+
           <div>
             <h4 className="text-white font-bold mb-4">Legal</h4>
             <ul className="space-y-2 text-sm">
@@ -53,10 +53,9 @@ const Footer = () => {
             </ul>
           </div>
         </div>
-        
+
         <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
           <p>&copy; {new Date().getFullYear()} Taxly Australia Pty Ltd. All rights reserved.</p>
-          <p>Made with ❤️ in Melbourne.</p>
         </div>
       </div>
     </footer>
